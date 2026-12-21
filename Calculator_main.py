@@ -1,10 +1,10 @@
-#! واجهة المستخدم (CLI) للآلة الحاسبة (احفظ الملف باسم calculator_main.py) — تعتمد على ملف calculator_processing.py
+# واجهة المستخدم (CLI) للآلة الحاسبة (احفظ الملف باسم calculator_main.py) — تعتمد على ملف calculator_processing.py
 from __future__ import annotations  # السماح باستخدام الأنواع الحديثة (Type Hints) في بايثون قبل تعريفها بالكامل
 
 import math  # استدعاء مكتبة الرياضيات لفحص الأرقام المحدودة (isfinite)
 from typing import Callable  # استدعاء النوع Callable لتوصيف الدوال الممررة كمتغيرات
 
-from Calculatorprocessing import Calculator  # استيراد كلاس Calculator من ملف المحرك calculatorprocessing.py
+from calculator_processing import Calculator  # استيراد كلاس Calculator من ملف المحرك calculatorprocessing.py
 
 OperationHandler = Callable[..., float | list[float]]  # تعريف نوع مختصر لأي دالة حسابية ترجع رقم مفرد أو قائمة أرقام
 EXIT_COMMANDS = {"b", "back", "q"}  # مجموعة بالأوامر المسموح بها للرجوع للقائمة الرئيسية

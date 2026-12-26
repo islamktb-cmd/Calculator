@@ -1,4 +1,4 @@
-# واجهة المستخدم (CLI) للآلة الحاسبة (احفظ الملف باسم calculator_main.py) — تعتمد على ملف calculator_processing.py
+# ! واجهة المستخدم (CLI) للآلة الحاسبة (احفظ الملف باسم calculator_main.py) — تعتمد على ملف calculator_processing.py
 from __future__ import annotations  # السماح باستخدام الأنواع الحديثة (Type Hints) في بايثون قبل تعريفها بالكامل
 
 import math  # استدعاء مكتبة الرياضيات لفحص الأرقام المحدودة (isfinite)
